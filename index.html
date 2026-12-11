@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soul Me — Студія йоги та пілатесу у Львові</title>
+  <meta name="description"
+    content="Soul Me — студія йоги та пілатесу у Львові. Силова йога, йога на полотнах та пілатес на платформах для тіла, дихання та внутрішньої рівноваги.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=12">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo-wrap">
+        <span class="logo">Soul Me</span>
+        <span class="logo-sub">Студія йоги та пілатесу</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="burger" aria-label="Відкрити меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav" aria-label="Основна навігація">
+        <a href="#about">Про нас</a>
+        <a href="#services">Послуги</a>
+        <a href="#team">Команда</a>
+        <a href="#pricing">Абонементи</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-image-wrapper">
+        <img src="img/hero.png" alt="Тренерка Soul Me у студії йоги" class="hero-image" width="1920" height="1080"
+          fetchpriority="high">
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="subtitle">Студія йоги та пілатесу</span>
+          <h1 class="logo-title">Soul Me</h1>
+
+          <h2 class="hero-title">
+            <span class="desk-only">Віднайди силу<br>всередині себе.</span>
+            <span class="mob-only">Простір, де рух повертає до себе.</span>
+          </h2>
+
+          <hr class="hero-divider">
+
+          <p class="hero-text">
+            <span class="desk-only">Простір, де рух допомагає<br>повернутися до себе.</span>
+            <span class="mob-only">Практика для тіла, дихання та внутрішньої рівноваги</span>
+          </p>
+
+          <a href="#registration" class="btn btn--accent btn--hero">Записатися на заняття</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-container">
+        <img src="img/about.png" alt="Інтер'єр залу студії Soul Me з килимками для йоги" class="about-image" width="560"
+          height="600" loading="lazy" decoding="async">
+
+        <div class="about-content">
+          <span class="subtitle-muted">Про Soul Me</span>
+          <h2>Більше, ніж просто<br>студія</h2>
+
+          <p class="about-text">
+            <span class="text-highlight">Soul Me</span> — це простір, де можна зупинитися. Тут рух зустрічається з
+            диханням, тиша — з усвідомленістю, а кожна практика допомагає трохи краще почути себе.
+          </p>
+
+          <p class="about-text">
+            Ми створили місце, де не потрібно поспішати чи відповідати чиїмось очікуванням. Тут можна прислухатися до
+            свого тіла, відчути його силу та дозволити собі просто бути в моменті.
+          </p>
+
+          <div class="about-motto">
+            <span>Твій час</span><span class="bar">|</span><span>Твій рух</span><span class="bar">|</span><span>Твій
+              простір</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Послуги</h2>
+          <span class="header-divider">|</span>
+          <p class="section-subtitle">Оберіть практику,<br>котра вам відгукується</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card">
+            <span class="service-number">01</span>
+            <div class="service-card-photo-wrap">
+              <img src="img/service1.png" alt="Силова йога у студії Soul Me" class="service-card-image" width="340"
+                height="260" loading="lazy" decoding="async">
+            </div>
+            <h3 class="card__title">Силова йога</h3>
+            <span class="service-tags">Сила | Тонус</span>
+            <p class="card__text">Активна практика, що допомагає відчути тіло, рухатися впевненіше та глибше.</p>
+            <a href="#registration" class="btn btn--primary card__btn">Записатися &rarr;</a>
+          </article>
+
+          <article class="card service-card">
+            <span class="service-number">02</span>
+            <div class="service-card-photo-wrap">
+              <img src="img/service2.png" alt="Йога на полотнах у повітрі" class="service-card-image" width="340"
+                height="260" loading="lazy" decoding="async">
+            </div>
+            <h3 class="card__title">Йога на полотнах</h3>
+            <span class="service-tags">Невагомість | Баланс</span>
+            <p class="card__text">Практика в повітрі, що поєднує м'який рух, розтягнення та відчуття легкості.</p>
+            <a href="#registration" class="btn btn--primary card__btn">Записатися &rarr;</a>
+          </article>
+
+          <article class="card service-card">
+            <span class="service-number">03</span>
+            <div class="service-card-photo-wrap">
+              <img src="img/service3.png" alt="Пілатес на платформах-реформерах" class="service-card-image" width="340"
+                height="260" loading="lazy" decoding="async">
+            </div>
+            <h3 class="card__title">Пілатес на платформах</h3>
+            <span class="service-tags">Витривалість | Рух</span>
+            <p class="card__text">Контрольовані вправи для зміцнення м'язів, покращення постави та балансу тіла.</p>
+            <a href="#registration" class="btn btn--primary card__btn">Записатися &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="team">
+      <div class="container">
+        <div class="section-header">
+          <h2>Наша команда</h2>
+          <span class="header-divider">|</span>
+          <p class="section-subtitle">Оберіть свого тренера</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="card trainer-card">
+            <div class="trainer-info">
+              <h3 class="trainer-name">Анастасія</h3>
+              <span class="trainer-role">Силова йога | Пілатес</span>
+              <p class="trainer-exp">4 роки практики</p>
+              <p class="trainer-subexp">Сертифікована інструкторка</p>
+              <blockquote class="trainer-quote">“Йога — це не про те, щоб зробити більше. Це про те, щоб відчути краще.”
+              </blockquote>
+            </div>
+            <img src="img/trainer1.png" alt="Тренерка Анастасія" class="trainer-photo" width="150" height="200"
+              loading="lazy" decoding="async">
+          </article>
+
+          <article class="card trainer-card">
+            <div class="trainer-info">
+              <h3 class="trainer-name">Єва</h3>
+              <span class="trainer-role">Силова йога | Йога на полотнах</span>
+              <p class="trainer-exp">6 років практики</p>
+              <p class="trainer-subexp">Сертифікована інструкторка</p>
+              <blockquote class="trainer-quote">“Результати починаються з уваги до того, що відчуваєш.”</blockquote>
+            </div>
+            <img src="img/trainer2.png" alt="Тренерка Єва" class="trainer-photo" width="150" height="200" loading="lazy"
+              decoding="async">
+          </article>
+
+          <article class="card trainer-card">
+            <div class="trainer-info">
+              <h3 class="trainer-name">Жасмін</h3>
+              <span class="trainer-role">Йога на полотнах</span>
+              <p class="trainer-exp">1,5 роки практики</p>
+              <p class="trainer-subexp">Інструкторка початківець</p>
+              <blockquote class="trainer-quote">“Іноді, щоб знайти рівновагу, потрібно дозволити собі відпустити
+                контроль.”</blockquote>
+            </div>
+            <img src="img/trainer3.png" alt="Тренерка Жасмін" class="trainer-photo" width="150" height="200"
+              loading="lazy" decoding="async">
+          </article>
+
+          <article class="card trainer-card">
+            <div class="trainer-info">
+              <h3 class="trainer-name">Марина</h3>
+              <span class="trainer-role">Усі напрямки</span>
+              <p class="trainer-exp">8+ років практики</p>
+              <p class="trainer-subexp">Засновниця студії</p>
+              <blockquote class="trainer-quote">“Твоя практика не повинна бути ідеальною, вона повинна бути твоєю.”
+              </blockquote>
+            </div>
+            <img src="img/trainer4.png" alt="Засновниця студії Марина" class="trainer-photo" width="150" height="200"
+              loading="lazy" decoding="async">
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Абонементи</h2>
+          <span class="header-divider">|</span>
+          <p class="section-subtitle">Оберіть формат, який<br>підходить саме вам</p>
+        </div>
+
+        <div class="pricing__grid">
+          <article class="plan">
+            <h3 class="plan__name">START</h3>
+            <p class="plan__desc">Для тих, хто починає</p>
+            <ul class="plan__list">
+              <li><strong>4</strong> заняття</li>
+              <li><strong>30</strong> днів</li>
+            </ul>
+            <p class="plan__price">1200 <span>₴</span></p>
+            <a href="#registration" class="btn btn--ghost plan__btn">Записатися &rarr;</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__badge">Найпопулярніший</span>
+            <h3 class="plan__name">FLOW</h3>
+            <p class="plan__desc">Для створення стабільної практики</p>
+            <ul class="plan__list">
+              <li><strong>8</strong> занять</li>
+              <li><strong>30</strong> днів</li>
+              <li>Доступ до всіх напрямків</li>
+            </ul>
+            <p class="plan__price">1800 <span>₴</span></p>
+            <a href="#registration" class="btn btn--primary plan__btn">Записатися &rarr;</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">SOUL</h3>
+            <p class="plan__desc">Для тих, хто обирає більше</p>
+            <ul class="plan__list">
+              <li><strong>Безліміт</strong></li>
+              <li><strong>30</strong> днів</li>
+            </ul>
+            <p class="plan__price">2100 <span>₴</span></p>
+            <a href="#registration" class="btn btn--ghost plan__btn">Записатися &rarr;</a>
+          </article>
+        </div>
+
+        <div class="pricing-extra">
+          <h3 class="extra-title">Більше, ніж<br>просто йога</h3>
+          <ul class="extra-grid">
+            <li>Напрямки практики</li>
+            <li>Обладнання для практики</li>
+            <li>Онлайн запис</li>
+            <li>Групові тренування</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <div class="section-header">
+          <h2>Відгуки</h2>
+          <span class="header-divider">|</span>
+          <p class="section-subtitle">Реальні історії<br>нашої спільноти</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-text">Нарешті знайшла місце, де можу повністю відключитися від щоденних справ. Після
+              кожного заняття виходжу з відчуттям легкості.</p>
+            <div class="review-person">
+              <hr class="review-line">
+              <span class="review-author">Анна</span>
+            </div>
+            <div class="review-avatar-box">
+              <img src="img/trainer1.png" alt="Відгук клієнтки Анни" class="review-avatar" width="90" height="90"
+                loading="lazy" decoding="async">
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">Дуже подобається атмосфера SOUL. Тут ніхто не змушує поспішати, кожне заняття
+              проходить у комфортному темпі.</p>
+            <div class="review-person">
+              <hr class="review-line">
+              <span class="review-author">Марія</span>
+            </div>
+            <div class="review-avatar-box">
+              <img src="img/trainer2.png" alt="Відгук клієнтки Марії" class="review-avatar" width="90" height="90"
+                loading="lazy" decoding="async">
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">Особливо полюбила силову йогу. Відчуваю, як змінюється не тільки тіло, а й ставлення
+              до себе.</p>
+            <div class="review-person">
+              <hr class="review-line">
+              <span class="review-author">Софія</span>
+            </div>
+            <div class="review-avatar-box">
+              <img src="img/trainer3.png" alt="Відгук клієнтки Софії" class="review-avatar" width="90" height="90"
+                loading="lazy" decoding="async">
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews-banner-wrapper">
+          <img src="img/reviews.png" alt="Зал студії Soul Me" class="reviews-banner" width="1177" height="216"
+            loading="lazy" decoding="async">
+          <div class="leave-review-box">
+            <p class="review-call">Ваш відгук<br>надихає нас ставати кращими</p>
+            <a href="#registration" class="btn btn--accent">Залишити відгук</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="registration" class="registration">
+      <div class="container">
+        <div class="section-header">
+          <h2>Реєстрація</h2>
+          <span class="header-divider">|</span>
+          <p class="section-subtitle">Заповніть форму, щоб почати шлях<br>до себе разом із SOUL ME</p>
+        </div>
+
+        <div class="registration-container">
+          <form class="registration-form" action="https://formspree.io/f/maeodewz" method="post">
+            <input type="hidden" name="_subject" value="Нова заявка на заняття — Soul Me">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"
+              style="position:absolute; left:-9999px">
+
+            <fieldset class="form__group">
+              <legend class="form__legend">Ваші дані</legend>
+
+              <label class="form__label" for="fullname">Ім'я</label>
+              <input class="form__field" type="text" id="fullname" name="fullname" placeholder="Діана Дякун" required>
+
+              <label class="form__label" for="email">Пошта</label>
+              <input class="form__field" type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+              <label class="form__label" for="tel">Номер телефону</label>
+              <input class="form__field" type="tel" id="tel" name="tel" pattern="\+?[0-9]{10,13}"
+                title="Введіть номер у форматі +380971234567" placeholder="+380971234567" required>
+
+              <label class="form__label" for="date">Дата народження</label>
+              <input class="form__field" type="date" id="date" name="date" required>
+            </fieldset>
+
+            <fieldset class="form__group">
+              <legend class="form__legend">Деталі заняття</legend>
+
+              <label class="form__label" for="visit-date">Бажана дата</label>
+              <input class="form__field" type="date" id="visit-date" name="visit-date" required>
+
+              <label class="form__label" for="trainer">Тренер</label>
+              <select class="form__field" id="trainer" name="trainer">
+                <option value="">Не має значення</option>
+                <option value="Anastasia">Анастасія (Силова йога, Пілатес)</option>
+                <option value="Eva">Єва (Силова йога, Йога на полотнах)</option>
+                <option value="Maryna">Марина (Усі напрямки)</option>
+                <option value="Jasmin">Жасмін (Йога на полотнах)</option>
+              </select>
+
+              <label class="form__label" for="practice">Напрямок практики</label>
+              <select class="form__field" id="practice" name="practice">
+                <option value="Aerial-yoga">Йога на полотнах</option>
+                <option value="Power-yoga">Силова йога</option>
+                <option value="Pilates">Пілатес на платформах</option>
+              </select>
+            </fieldset>
+
+            <fieldset class="form__group">
+              <legend class="form__legend">Як з вами зв'язатися</legend>
+
+              <input type="radio" id="call" name="contact" value="call" checked>
+              <label for="call">Подзвонити</label>
+
+              <input type="radio" id="chat" name="contact" value="chat">
+              <label for="chat">Написати на пошту</label>
+            </fieldset>
+
+            <div class="form__check">
+              <input type="checkbox" id="agree" name="agree" required>
+              <label for="agree">Погоджуюся на обробку даних</label>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Зареєструватися</button>
+          </form>
+
+          <img src="img/registration.png" alt="Заняття йогою у студії Soul Me" class="registration-image" width="521"
+            height="640" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="footer">
+    <div class="container footer-container">
+      <div class="footer-col footer-brand">
+        <span class="footer-logo">SOUL ME</span>
+        <p>Йога, що починається<br>з тебе</p>
+      </div>
+
+      <div class="footer-col footer-nav">
+        <h4>Навігація</h4>
+        <a href="#">Головна</a>
+        <a href="#services">Послуги</a>
+        <a href="#team">Команда</a>
+        <a href="#pricing">Абонементи</a>
+        <a href="#contacts">Контакти</a>
+      </div>
+
+      <div class="footer-col footer-contacts">
+        <h4>Контакти</h4>
+        <p>Львів, вул. Соборна, 12а</p>
+        <p>Пн–Сб: 09:00–20:00</p>
+        <p>+380 00 000 00 00</p>
+      </div>
+
+      <div class="footer-col footer-motto">
+        <p>Тіло в русі,<br>душа в рівновазі</p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Soul Me. Всі права захищені</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.nav a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        document.getElementById('nav-toggle').checked = false;
+      });
+    });
+  </script>
+</body>
+
+</html>
