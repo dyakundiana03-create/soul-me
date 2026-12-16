@@ -2,7 +2,7 @@
 
 Односторінковий адаптивний сайт студії йоги та пілатесу «Soul Me».
 
-**Демо:** https://YOUR_USERNAME.github.io/soul-me/
+**Демо:** [https://dyakundiana03-create.github.io/soul-me](https://dyakundiana03-create.github.io/soul-me/)
 
 ## Що реалізовано
 - Адаптивна верстка для десктопів, планшетів та смартфонів (від 320px до 1920px)
